@@ -16,7 +16,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir -p app_src
-          unzip -o kolnovel_reader_flutter.zip -d app_src
+          unzip -o kolnovel_reader.zip -d app_src
 
       - name: Setup Java 17
         uses: actions/setup-java@v4
